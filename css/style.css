@@ -1855,3 +1855,8 @@ ul {
         margin: 0 auto;
     }
 }
+
+/* Entrance animations start outside the page */
+section {
+    overflow-x: clip;
+}
